@@ -32,3 +32,15 @@ RockVision is a Machine Learning project focused on rock and mineral image segme
 
 ## Note
 The dataset is not included in this repository.
+## Dataset
+
+The RockVision project uses a rock and mineral image dataset containing images and their corresponding segmentation masks.
+
+**Download Dataset:** https://www.kaggle.com/datasets/arjun1501/rockvision-dataset
+
+The dataset is hosted separately on Kaggle due to its large size.
+
+## Dataset Structure
+
+- Images – Rock and mineral images.
+- Masks – Corresponding segmentation masks.
